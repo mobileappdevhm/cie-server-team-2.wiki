@@ -44,13 +44,13 @@
 - **Find a specific campus**: GET /api/locations/{ID} - Returns the campus with the passed id
 
 ### POST Requests
-- **Create campus **: POST /api/locations - Pass campus object and get the created campus in return
+- **Create campus**: POST /api/locations - Pass campus object and get the created campus in return
 
 ### PUT Requests
-- **Update campus **: PUT /api/locations - Pass the campus object and get the updated campus in return
+- **Update campus**: PUT /api/locations - Pass the campus object and get the updated campus in return
 
 ### DELETE Requests
-- **Delete campus **: DELETE /api/locations/{ID} - Pass the ID of the campus to delete
+- **Delete campus**: DELETE /api/locations/{ID} - Pass the ID of the campus to delete
 
 
 ## Lecturers
