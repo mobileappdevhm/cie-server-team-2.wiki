@@ -6,14 +6,18 @@
 > - Methods only usable with normal user priviliges are marked with: **RESTRICTED**
 > - Methods only usable with administrator priviliges are marked with: **ADMIN**
 
+
 ## Authentication
 > URL: `http://example.de/api/auth`
+
 
 ## Users
 > URL: `http://example.de/api/users`
 
+
 ## Courses
 > URL: `http://example.de/api/courses`
+
 
 ## Departments
 > URL: `http://example.de/api/departments`
@@ -31,8 +35,23 @@
 ### DELETE Requests
 - **Delete department**: DELETE /api/departments/{ID} - Pass the ID of the department to delete
 
+
 ## Campuses (Locations)
 > URL: `http://example.de/api/locations`
+
+### GET Requests
+- **Find all campuses**: GET /api/locations - Returns all campuses in a list
+- **Find a specific campus**: GET /api/locations/{ID} - Returns the campus with the passed id
+
+### POST Requests
+- **Create campus **: POST /api/locations - Pass campus object and get the created campus in return
+
+### PUT Requests
+- **Update campus **: PUT /api/locations - Pass the campus object and get the updated campus in return
+
+### DELETE Requests
+- **Delete campus **: DELETE /api/locations/{ID} - Pass the ID of the campus to delete
+
 
 ## Lecturers
 > URL: `http://example.de/api/lecturers`
