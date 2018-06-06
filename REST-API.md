@@ -18,6 +18,19 @@
 ## Departments
 > URL: `http://example.de/api/departments`
 
+### GET Requests
+- **Find all departments**: GET /api/departments - Returns all departments in a list
+- **Find a specific department**: GET /api/departments/{ID} - Returns the department with the passed id
+
+### POST Requests
+- **Create department**: POST /api/departments - Pass department object and get the created department in return
+
+### PUT Requests
+- **Update department**: PUT /api/departments - Pass the department object and get the updated department in return
+
+### DELETE Requests
+- **Delete department**: DELETE /api/departments/{ID} - Pass the ID of the department to delete
+
 ## Campuses (Locations)
 > URL: `http://example.de/api/locations`
 
@@ -29,10 +42,10 @@
 - **Find a specific lecturer**: GET /api/lecturers/{ID} - Returns the lecturer with the passed id
 
 ### POST Requests
-- **Create lecturer**: POST /api/lecturer - Pass lecturer object and get the created lecturer in return
+- **Create lecturer**: POST /api/lecturers - Pass lecturer object and get the created lecturer in return
 
 ### PUT Requests
-- **Update lecturer**: PUT /api/lecturer - Pass the lecturer object and get the updated lecturer in return
+- **Update lecturer**: PUT /api/lecturers - Pass the lecturer object and get the updated lecturer in return
 
 ### DELETE Requests
-- **Delete lecturer**: DELETE /api/lecturer/{ID} - Pass the ID of the lecturer to delete
+- **Delete lecturer**: DELETE /api/lecturers/{ID} - Pass the ID of the lecturer to delete
