@@ -1,4 +1,4 @@
-# Sprint 2 - Review
+![Sprint 2 header image](https://github.com/mobileappdevhm/cie-server-team-2/blob/master/res/sprint2/review-header.png)
 
 In Sprint 2 the first version of the server and web interface were set up so some things may be kind of buggy. Overall the progress was pretty good, most features could be implemented. A little more documentation would be good.
 
