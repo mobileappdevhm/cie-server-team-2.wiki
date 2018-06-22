@@ -13,6 +13,8 @@ The course lottery has been implemented, so when a course is overbooked some use
 ### Course import
 We needed a possibility to import Courses in English from existing sources. There were two sources: XML from hm.edu and NINE (nine.wi.hm.edu). The options are available in the course management.
 
+![Course import image](https://github.com/mobileappdevhm/cie-server-team-2/blob/master/res/pages/import_courses.png)
+
 ### Firebase Data messages in case server data changed
 The server is now sending data notifications to all clients in case a resource on the server has been changed (course, lecturer, campus, department) so all clients are always up-to-date!
 
@@ -24,6 +26,8 @@ Users are now able to reset their password using their E-Mail. They get a code s
 
 ### Color picker for department colors
 A color picker is available for the departments to choose the colors.
+
+![Color picker](https://github.com/mobileappdevhm/cie-server-team-2/blob/master/res/pages/color-picker.png)
 
 ### GDPR Ready
 We added a privacy notice in the settings page of the app.
