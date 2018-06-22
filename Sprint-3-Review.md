@@ -1,3 +1,5 @@
+![Sprint 3 Release Header](https://github.com/mobileappdevhm/cie-server-team-2/blob/master/res/pages/sprint-3-header.png)
+
 In this Sprint, we focused on data imports from different sources and some fine tuning of databases and objects.
 
 ## Import
